@@ -1,22 +1,17 @@
 # Addition-Of-Two-Numbers
 
 AIM
+
+
+
+
+
 To design and develop an Android application using Android Studio that takes two integer values as input, performs an addition operation, and displays the calculated sum on the screen.
 SOFTWARE REQUIREMENTS
-- Android Studio IDE
-- Java Programming Language
-- XML Layout Design
-- Android Emulator or Physical Android Device
-APPLICATION DESCRIPTION
-The application is designed to perform the basic arithmetic operation of addition.
 
-It contains two input boxes where users can enter numerical values. An ADD button is provided to calculate the total of the entered numbers. The calculated output is displayed in a separate result field.
 
-The application also displays the student's information at the top of the screen for identification.
 
-Student Details:
-- Name: ISRAVEL Y
-- Register Number: 212225240054
+
 ALGORITHM
 Step 1: Launch Android Studio and create a new Android application project.
 
@@ -25,12 +20,7 @@ Step 2: Choose Java as the programming language and complete the initial project
 Step 3: Create the application interface using XML in the activity_main.xml file.
 
 Step 4: Place the required UI elements in the layout:
-- TextView to display student details.
-- EditText to accept the first integer.
-- EditText to accept the second integer.
-- Button to execute the addition operation.
-- TextView to indicate the result.
-- EditText to show the calculated sum.
+
 Step 5: Open the MainActivity.java file and declare the required variables for all interface components.
 
 Step 6: Connect the XML components with Java code using the findViewById() method.
@@ -44,21 +34,11 @@ Step 9: Perform the addition operation and store the calculated value in a varia
 Step 10: Display the final sum in the result field and use Toast messages to notify users about empty or invalid inputs.
 
 Step 11: Execute the application using an emulator or an Android device and verify the output.
-PROGRAM
-1. MainActivity.java
-The Java code is developed to implement the addition functionality.
 
-The program performs the following tasks:
-- Declares and initializes the required Android UI components.
-- Accepts two integer values from the user through EditText fields.
-- Validates the input fields before performing the calculation.
-- Converts the entered strings into integer values.
-- Uses the Integer.parseInt() method for conversion.
-- Adds both numbers using the arithmetic + operator.
-- Stores the calculated sum in a variable.
-- Displays the final output using the setText() method.
-- Uses try-catch blocks to handle invalid numerical inputs.
-- Displays appropriate Toast notifications when the input is empty or invalid.
+
+
+
+
 
 PROGRAM
 ```
